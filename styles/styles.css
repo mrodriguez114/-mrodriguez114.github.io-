@@ -249,3 +249,25 @@ footer a:active {
         padding: 0;
     }
 }
+#special-event {
+    background-color: #FAF3DC;
+    border: 2px solid #4B5320;
+    padding: 15px 20px;
+    margin: 20px 0;
+}
+
+#special-event h3 {
+    margin-top: 0;
+    color: #4B5320;
+}
+
+#timer {
+    background-color: #1B2E1E;
+    color: #F39C12;
+    font-weight: bold;
+    font-size: 1.15em;
+    padding: 12px 15px;
+    border: 1px solid #4B5320;
+    text-align: center;
+    margin-top: 12px;
+}
