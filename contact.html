@@ -6,6 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Contact The Sleepy Sasquatch Outpost for coordinates, phone inquiries, and expedition support.">
     <link href="styles/styles.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="styles/styles.css">
+	<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script defer src="scripts/mapapi.js"></script>
 </head>
 <body>
 <div id="wrapper">
@@ -31,9 +35,10 @@
 
         <h3>Outpost Location &amp; Dispatch</h3>
         <ul>
-            <li><strong>Physical Address:</strong> 680 W King St, Boone, NC 28607</li>
+            <li><strong>Physical Address:</strong> 593 Pinnacle Dr, Boone, NC 28607</li>
             <li><strong>Base Camp Phone:</strong> (806) 867-5309</li>
             <li><strong>Dispatch Email:</strong> <a href="mailto:mrodriguez114@amarillocollege.com">mrodriguez114@amarillocollege.com</a></li>
+            <div id="map"></div>
             <li><strong>Check-In Hours:</strong> Daily from 3:00 PM &ndash; 11:00 PM (After-hours thermal beacon check-in available)</li>
         </ul>
     </main>
